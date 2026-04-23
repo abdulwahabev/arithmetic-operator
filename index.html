@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS class-2</title>
+    <!-- link css external custom -->
+    <link rel="stylesheet" href="./style.css">
+    <!-- bootstrap 5 css link -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+</head>
+
+<body>
+    <!-- header section -->
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+                <!-- HEADING -->
+                <a class="navbar-brand ms-0 ms-lg-5 fw-bold" href="#">
+                    Chapter 1-7
+                </a>
+                <!-- TOGGLER -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <!-- SEARCH -->
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <form class="d-flex ms-auto mt-2 mt-lg-0">
+                        <input class="form-control me-2" type="search" placeholder="Search">
+                        <button class="btn" style="background-color:#4c5f9a; color:white;">
+                            Search
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- main section -->
+    <main>
+        <!-- main heading -->
+        <div class="heading text-center pt-3">
+            <p style="font-weight: 700; font-size: 18px;">Chapter # 1 - 7 | Introduction to JavaScript | Data Types |
+                Alert | Arithmetic operators</p>
+        </div>
+        <!-- draw a line below main heading -->
+        <div class="container" style="width:100%; height:1px; background:rgb(0, 0, 0);"></div>
+        <br>
+        <!-- container in which multiple buttons -->
+        <div class="container" style="border: 1px solid black; padding:10px; text-align:center;">
+            <button type="button" class="btn btn-danger m-1" id="alertName">Alert Name</button>
+            <button type="button" class="btn btn-danger m-1" id="alertNumber">Alert Number</button>
+            <button type="button" class="btn btn-danger m-1" id="variableName">Show Variable Names</button>
+            <button type="button" class="btn btn-danger m-1" id="camelCase">Show camelCase Examples</button>
+            <button type="button" class="btn btn-danger m-1" id="sumNumber">Sum 2 Numbers</button>
+            <button type="button" class="btn btn-danger m-1" id="subtractNumber">Subtract 2 Numbers</button>
+            <button type="button" class="btn btn-danger m-1" id="multiplyNumber">Multiply 2 Numbers</button>
+            <button type="button" class="btn btn-danger m-1" id="dividNumber">Divide 2 Numbers</button>
+            <button type="button" class="btn btn-danger m-1" id="calculateNumber">Calculate Some Numbers</button>
+        </div>
+        <!-- heading for orginal statement -->
+        <div class="heading text-center mt-4" style="font-weight: 700;">Original Statement</div>
+
+        <!-- empty box for original statement -->
+        <div class="container mt-2" style="border: 1px solid black; padding: 20px;" id="showStatement"></div>
+        <!-- clear statement button -->
+        <div style="text-align: center; margin-top: 10px;">
+            <button style="border:1px solid;" id="clearStatmentButton">Clear Statement</button>
+        </div>
+
+        <!-- heading for output statement -->
+        <div class="heading text-center mt-4" style="font-weight: 700;">Output / Result</div>
+
+        <!-- empty box -->
+        <div class="container mt-2" style="border: 1px solid black; padding: 20px;" id="showOutput"></div>
+        <!-- clear output button -->
+        <div style="text-align: center; margin-top: 10px;">
+            <button style="border:1px solid;" id="clearOutputButton">Clear Output</button>
+        </div>
+        <br>
+
+        <footer>
+            <p class="bg-secondary py-2 text-center text-white mb-0" style="font-weight: bold;">&copy 2025; All Right
+                Reserved.</p>
+        </footer>
+
+    </main>
+
+    <!-- bootstrap 5 js  -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JavaScript custom -->
+    <script src="./script.js"></script>
+</body>
+
+</html>
